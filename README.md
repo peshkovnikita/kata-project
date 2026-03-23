@@ -1,2 +1,2 @@
-# kata-project
-Создание шаблона для проекта на React
+# kata-project-test
+Создание шаблона на React
