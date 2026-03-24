@@ -1,2 +1,2 @@
 # kata-project-test
-Создание шаблона на React
+Тестирование в React: настройка Vitest
